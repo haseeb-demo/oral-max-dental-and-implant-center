@@ -1,0 +1,9 @@
+# /Oral Max Dental and Implant Center/
+
+Canonical Origin: https://haseeb-demo.github.io/oral-max-dental-and-implant-center
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/oral-max-dental-and-implant-center/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/oral-max-dental-and-implant-center/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/oral-max-dental-and-implant-center/robots.txt): Crawler rules and permissions.
